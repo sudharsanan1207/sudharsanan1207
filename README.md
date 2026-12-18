@@ -29,7 +29,7 @@ Hi there! 👋 I'm Sudharsanan D
 
 📫 Connect With Me
 
-- GitHub: "My GitHub Profile" (https://github.com/)
+- GitHub: "My GitHub Profile" (https://github.com/sudharsanan1207)
 
 Thanks for visiting my profile! 😊
 ---
