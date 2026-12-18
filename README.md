@@ -32,3 +32,28 @@ Hi there! 👋 I'm Sudharsanan D
 - GitHub: "My GitHub Profile" (https://github.com/)
 
 Thanks for visiting my profile! 😊
+---
+
+## 💻 Tech Stack
+
+<p align="left">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sudharsanan1207&show_icons=true&theme=tokyonight)
+
+---
+
+## 🌱 Currently Learning
+
+- Python Programming
+- Artificial Intelligence
+- Machine Learning
+- Git & GitHub
