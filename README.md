@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi there! 👋 I'm Sudharsanan D
 
-<!--
-**sudharsanan1207/sudharsanan1207** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Aspiring Python Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning Python, Git & GitHub.
+
+🤖 Interested in Artificial Intelligence, Machine Learning and Software Development.
+
+🛠️ Technical Skills
+
+- Python
+- HTML
+- CSS
+- Git & GitHub
+
+🚀 Projects
+
+- Fake Product Review Detection
+- LLM-Based Security Operations Center (SOC)
+
+🎯 Goals
+
+- Improve my programming skills.
+- Build real-world projects.
+- Contribute to open-source projects.
+- Become a skilled Software Developer.
+
+📫 Connect With Me
+
+- GitHub: "My GitHub Profile" (https://github.com/)
+
+Thanks for visiting my profile! 😊
